@@ -12,16 +12,15 @@
 window.SITE = {
   // Shows the "draft for review" ribbon at the top. Set to false when it goes live.
   // Muestra la cinta de "borrador". Cambia a false cuando se publique.
-  draft: true,
+  draft: false,
 
   person: {
     name: "Mateo España Portilla",
     city: "Pasto, Colombia",
     email: "colibriazulado29@gmail.com",
-    // Your photo. Until Mateo sends one, the portrait is cropped from his 2024 portfolio.
-    // Tu foto. Mientras tanto, el retrato se recorta del portafolio 2024.
-    photo: "https://mir-s3-cdn-cf.behance.net/project_modules/1400_webp/42ebf1196960679.66289581bbb23.png",
-    photoCrop: true,
+    // Your photo (portrait, about 4:5) / Tu foto (vertical, aprox. 4:5)
+    photo: "images/mateo.jpg",
+    photoCrop: false,
     links: [
       { label: "Behance", url: "https://www.behance.net/espanaport8acb", handle: "behance.net/espanaport8acb" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/mateo-espa%C3%B1a-portilla-836b1614a", handle: "mateo-españa-portilla" },

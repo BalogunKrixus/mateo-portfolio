@@ -95,6 +95,8 @@ button { font: inherit; color: inherit; }
 .polaroid { position: relative; background: var(--cream); padding: 14px 14px 56px; border: 2px solid var(--night); box-shadow: 8px 8px 0 var(--night); transform: rotate(-4deg); }
 .polaroid .crop { position: relative; aspect-ratio: 1.73; overflow: hidden; background: var(--mari); }
 .polaroid .crop img { position: absolute; width: 260%; max-width: none; left: -135%; top: -26%; }
+.polaroid .crop.portrait { aspect-ratio: 4 / 5; }
+.pic.tall { width: min(100%, 380px); }
 .polaroid .crop img.full { width: 100%; height: 100%; left: 0; top: 0; object-fit: cover; }
 .polaroid .fb { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-size: clamp(56px, 8vw, 96px); color: var(--night); }
 .polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font-family: var(--display); font-size: 24px; color: var(--night); }

@@ -150,7 +150,7 @@
     if (!p.photo) return;
     const img = new Image();
     img.alt = p.name;
-    if (!p.photoCrop) img.className = "full";
+    if (!p.photoCrop) { img.className = "full"; $("#photo").classList.add("portrait"); $(".pic").classList.add("tall"); }
     img.addEventListener("load", () => { $("#photo .fb").hidden = true; });
     img.addEventListener("error", () => img.remove());
     img.src = p.photo;
