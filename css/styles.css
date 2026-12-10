@@ -230,6 +230,23 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
 .social small { font-size: 13px; opacity: .8; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; margin-top: 72px; padding-top: 24px; border-top: 1.5px solid #fff3e244; font-size: 14px; opacity: .85; }
 
+.ccols { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px 64px; align-items: start; }
+.or { margin-top: 36px; font-weight: 600; opacity: .85; }
+.or + .mail { margin-top: 10px; }
+.form { position: relative; display: grid; gap: 8px; background: var(--cream); color: var(--night); border: 2px solid var(--cream); padding: clamp(20px, 3vw, 32px); box-shadow: 8px 8px 0 var(--verm); }
+.form h3 { font-size: clamp(30px, 3vw, 40px); margin-bottom: 10px; }
+.form label { font-weight: 700; font-size: 15px; margin-top: 8px; }
+.form input, .form textarea { width: 100%; font: 16px/1.4 var(--text); padding: 12px 14px; min-height: 48px; border: 2px solid var(--night); border-radius: 10px; background: #fff; color: var(--night); }
+.form textarea { resize: vertical; min-height: 140px; }
+.form input.vh { width: 1px; height: 1px; min-height: 0; padding: 0; border: 0; }
+.form input:focus, .form textarea:focus { outline: 3px solid var(--mari); outline-offset: 1px; }
+.form [aria-invalid=true] { border-color: var(--verm); }
+.form .btn { justify-self: start; margin-top: 16px; background: var(--verm); color: var(--cream); box-shadow: 4px 4px 0 var(--night); }
+.form .btn:disabled { opacity: .6; cursor: progress; }
+.fstatus { min-height: 1.5em; font-weight: 600; }
+.fstatus.ok { color: var(--leaf); }
+.fstatus.err { color: #b3260a; }
+
 /* Responsive */
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -240,7 +257,7 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
 @media (max-width: 860px) {
   .hero .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .pic { width: min(86%, 400px); padding: 8px 0 48px; }
-  .type .top > div, .status, .about .cols { grid-template-columns: minmax(0, 1fr); }
+  .ccols, .type .top > div, .status, .about .cols { grid-template-columns: minmax(0, 1fr); }
   .glyphs { grid-template-columns: minmax(0, 1fr); }
   .big-g { position: relative; top: 0; max-width: 260px; font-size: 160px; }
 }

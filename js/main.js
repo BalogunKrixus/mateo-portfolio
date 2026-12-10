@@ -163,6 +163,7 @@
     m.textContent = p.email;
     $("#social").innerHTML = p.links.map((l) => `<a href="${esc(l.url)}" rel="noopener"><b>${esc(l.label)}</b><small>${esc(l.handle)}</small></a>`).join("");
     $("#yr").textContent = new Date().getFullYear();
+    if (p.photoCaption) $("#cap").textContent = p.photoCaption;
   }
 
   // Events
@@ -201,6 +202,43 @@
     try { await navigator.clipboard.writeText(S.person.email); b.textContent = t("copied"); }
     catch (err) { const r = document.createRange(); r.selectNodeContents($("#mail")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
     setTimeout(() => { b.textContent = t("copy"); }, 1800);
+  });
+
+  // Contact form: sent by FormSubmit (formsubmit.co) to person.formEmail
+  $("#form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = e.target;
+    const st = $("#f-status");
+    const fields = [$("#f-name"), $("#f-email"), $("#f-msg")];
+    let bad = null;
+    fields.forEach((el) => { const ok = el.value.trim() && el.checkValidity(); el.setAttribute("aria-invalid", String(!ok)); if (!ok && !bad) bad = el; });
+    if (bad) { bad.focus(); return; }
+    if (f._honey.value) return;
+    const btn = $("#f-send");
+    btn.disabled = true; btn.textContent = t("fSending");
+    st.className = "fstatus"; st.textContent = "";
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/" + encodeURIComponent(S.person.formEmail || S.person.email), {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          name: $("#f-name").value.trim(),
+          email: $("#f-email").value.trim(),
+          message: $("#f-msg").value.trim(),
+          _subject: "Portfolio: new message from " + $("#f-name").value.trim(),
+          _replyto: $("#f-email").value.trim(),
+          _template: "table"
+        })
+      });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok || String(data.success) === "false") throw new Error(data.message || "send failed");
+      f.reset();
+      st.className = "fstatus ok"; st.textContent = t("fOk");
+    } catch (err) {
+      st.className = "fstatus err"; st.textContent = t("fErr") + " " + S.person.email;
+    } finally {
+      btn.disabled = false; btn.textContent = t("fSend");
+    }
   });
 
   function replay() {

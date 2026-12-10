@@ -1,6 +1,6 @@
 # Mateo España Portilla · Portfolio
 
-Bilingual (Spanish / English) portfolio for Mateo España Portilla, graphic designer and illustrator from Pasto, Colombia. Headlines are set in **Sample Sans**, the display typeface Mateo is designing with Christopher Balogun ([source](https://github.com/BalogunKrixus/samplesans)).
+Bilingual (Spanish / English) portfolio for Mateo España Portilla, Colombian graphic designer and illustrator based in Leicester, UK. Headlines are set in **Sample Sans**, the display typeface Mateo is designing with Christopher Balogun ([source](https://github.com/BalogunKrixus/samplesans)).
 
 Plain HTML, CSS and JavaScript: no build step, no frameworks. Open `index.html` in a browser and it works.
 
@@ -22,6 +22,10 @@ Almost everything lives in **`js/content.js`**:
 
 1. Put the images in `images/`, e.g. `images/my-project-1.jpg` (JPG or WebP, about 1600px wide).
 2. Copy one of the project blocks in `content.js` and change its fields: `id` (unique, no spaces), `title`, `client`, `year`, `cats`, `colour` (`vermilion`, `cobalt`, `marigold`, `ink`, `rose`, `leaf`), `tools`, `summary` (es + en), `cover` and `images`.
+
+### Contact form
+
+The form sends messages to `person.formEmail` through [FormSubmit](https://formsubmit.co) (free, no account). **The very first message triggers a one-time activation email from FormSubmit to that inbox: open it and click "Activate Form"**, otherwise messages won't arrive. After activating, FormSubmit offers a random alias you can use in place of the email address to hide it from bots.
 
 ### Photo
 
@@ -60,6 +64,10 @@ Casi todo está en **`js/content.js`**:
 
 1. Guarda las imágenes en `images/` (JPG o WebP, unos 1600 px de ancho).
 2. Copia un bloque de proyecto en `content.js` y cambia sus campos: `id` (único, sin espacios), `title`, `client`, `year`, `cats`, `colour`, `tools`, `summary` (es y en), `cover` e `images`.
+
+### Formulario de contacto
+
+Los mensajes llegan a `person.formEmail` a través de FormSubmit. **El primer mensaje envía un correo de activación a esa bandeja: ábrelo y haz clic en "Activate Form"**; si no, los mensajes no llegarán.
 
 ### Foto
 

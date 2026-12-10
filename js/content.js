@@ -16,8 +16,13 @@ window.SITE = {
 
   person: {
     name: "Mateo España Portilla",
-    city: "Pasto, Colombia",
-    email: "colibriazulado29@gmail.com",
+    city: "Leicester, United Kingdom",
+    // Shown on the polaroid in the hero / Se muestra en la polaroid
+    photoCaption: "Leicester, UK",
+    email: "espanaportilla@gmail.com",
+    // Contact form messages are delivered to this address by FormSubmit (formsubmit.co).
+    // Los mensajes del formulario llegan a este correo a través de FormSubmit.
+    formEmail: "espanaportilla@gmail.com",
     // Your photo (portrait, about 4:5) / Tu foto (vertical, aprox. 4:5)
     photo: "images/mateo.jpg",
     photoCrop: false,
@@ -34,7 +39,7 @@ window.SITE = {
       draft: "Borrador v0.1 para revisión de Mateo · imágenes temporales desde Behance",
       navWork: "Proyectos", navType: "Tipografía", navAbout: "Sobre mí", navContact: "Contacto",
       heroHello: "¡Hola!", heroName: "Soy Mateo",
-      heroRole: "Diseñador gráfico e ilustrador de Pasto, Colombia. Diseño con una mirada sensible y atenta a los detalles: food design, lettering, editorial e identidad visual.",
+      heroRole: "Diseñador gráfico e ilustrador colombiano, hoy en Leicester, Reino Unido. Diseño con una mirada sensible y atenta a los detalles: food design, lettering, editorial e identidad visual.",
       available: "Disponible para freelance y tiempo completo",
       ctaWork: "Ver proyectos", ctaMail: "Escríbeme",
       ticker: ["Food design", "Lettering", "Diseño editorial", "Identidad visual", "Ilustración", "Fotografía", "Diseño sonoro"],
@@ -71,13 +76,17 @@ window.SITE = {
       skillList: ["Food design", "Diseño editorial", "Diseño sonoro", "Branding e identidad visual", "Ilustración", "Fotografía", "Social media", "Postproducción audiovisual", "Infografías"],
       contactTitle: "¿Hablamos?",
       contactLede: "Cuéntame tu proyecto. Respondo en español o en inglés.",
-      copy: "Copiar", copied: "Copiado"
+      copy: "Copiar", copied: "Copiado",
+      formTitle: "Envíame un mensaje", fName: "Nombre", fEmail: "Tu correo", fMsg: "Mensaje", fSend: "Enviar mensaje",
+      fSending: "Enviando…", fOk: "¡Gracias! Tu mensaje llegó. Te respondo pronto.",
+      fErr: "No se pudo enviar. Escríbeme directamente a",
+      orMail: "O escríbeme directamente"
     },
     en: {
       draft: "Draft v0.1 for Mateo's review · temporary images from Behance",
       navWork: "Work", navType: "Type", navAbout: "About", navContact: "Contact",
       heroHello: "¡Hola!", heroName: "I'm Mateo",
-      heroRole: "Graphic designer and illustrator from Pasto, Colombia. I design with a sensitive eye and close attention to detail: food design, lettering, editorial and visual identity.",
+      heroRole: "Colombian graphic designer and illustrator, now based in Leicester, United Kingdom. I design with a sensitive eye and close attention to detail: food design, lettering, editorial and visual identity.",
       available: "Available for freelance and full-time work",
       ctaWork: "See the work", ctaMail: "Write to me",
       ticker: ["Food design", "Lettering", "Editorial design", "Visual identity", "Illustration", "Photography", "Sound design"],
@@ -114,7 +123,11 @@ window.SITE = {
       skillList: ["Food design", "Editorial design", "Sound design", "Branding and visual identity", "Illustration", "Photography", "Social media", "Video post-production", "Infographics"],
       contactTitle: "Let's talk",
       contactLede: "Tell me about your project. I reply in Spanish or English.",
-      copy: "Copy", copied: "Copied"
+      copy: "Copy", copied: "Copied",
+      formTitle: "Send me a message", fName: "Name", fEmail: "Your email", fMsg: "Message", fSend: "Send message",
+      fSending: "Sending…", fOk: "Thank you! Your message is on its way. I'll reply soon.",
+      fErr: "It couldn't be sent. Email me directly at",
+      orMail: "Or email me directly"
     }
   },
 
