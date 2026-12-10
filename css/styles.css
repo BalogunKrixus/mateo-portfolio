@@ -80,6 +80,7 @@ button { font: inherit; color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   html { scroll-behavior: auto; }
+  .b-wing.ghost { display: none; }
 }
 
 /* Hero */
@@ -101,9 +102,11 @@ button { font: inherit; color: inherit; }
 .polaroid .fb { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-size: clamp(56px, 8vw, 96px); color: var(--night); }
 .polaroid figcaption { position: absolute; left: 0; right: 0; bottom: 12px; text-align: center; font-family: var(--display); font-size: 24px; color: var(--night); }
 .tape { position: absolute; width: 110px; height: 30px; background: #f2dca0cc; border: 1px solid #0000001a; top: -14px; left: 50%; transform: translateX(-50%) rotate(3deg); }
-.bird { position: absolute; width: 50%; left: -22%; top: -4%; filter: drop-shadow(5px 6px 0 #1d141055); }
-@keyframes hover { 50% { transform: translate(-4px, -8px) rotate(-2deg); } }
-.bird { animation: hover 3.2s ease-in-out infinite; }
+.bird { position: absolute; width: 58%; left: -30%; top: -9%; aspect-ratio: 640 / 496; pointer-events: none; animation: hover 3.2s ease-in-out infinite; }
+.bird img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+.b-wing { transform-origin: 50.6% 37.2%; animation: flap .12s ease-in-out infinite alternate; will-change: transform; }
+.b-wing.ghost { opacity: .32; animation-delay: -.06s; }
+@keyframes flap { from { transform: rotate(-10deg); } to { transform: rotate(30deg) scaleY(.92); } }
 
 /* Ticker */
 .ticker { background: var(--mari); color: var(--night); border-block: 2px solid var(--night); overflow: hidden; }
@@ -258,7 +261,7 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
   .hero h1 { font-size: clamp(64px, 11.5vw, 176px); }
   .hero .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .pic, .pic.tall { width: min(86%, 400px); padding: 8px 0 48px; }
-  .bird { width: 46%; left: auto; right: -14%; top: auto; bottom: 2%; }
+  .bird { width: 48%; left: auto; right: -4%; top: auto; bottom: -2%; }
   .ccols, .type .top > div, .status, .about .cols { grid-template-columns: minmax(0, 1fr); }
   .glyphs { grid-template-columns: minmax(0, 1fr); }
   .big-g { position: relative; top: 0; max-width: 260px; font-size: 160px; }
