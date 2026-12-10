@@ -68,3 +68,5 @@ Cambia `person.photo` a `images/mateo.jpg` y `photoCrop` a `false`.
 ### Publicar
 
 En GitHub: **Settings → Pages → Deploy from a branch → main / (root)**. Cada cambio que subas a `main` actualiza el sitio.
+
+> **Tip:** after editing `css/` or `js/` files, bump the `?v=` number on their links in `index.html` (e.g. `?v=2` → `?v=3`) so visitors see the change straight away instead of an old cached copy.
