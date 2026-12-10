@@ -1,6 +1,6 @@
 # Mateo España Portilla · Portfolio
 
-Bilingual (Spanish / English) portfolio for Mateo España Portilla, Colombian graphic designer and illustrator based in Leicester, UK. Headlines are set in **Sample Sans**, Mateo's display typeface in development.
+Bilingual (Spanish / English) portfolio for Mateo España Portilla, Colombian graphic designer and illustrator based in Leicester, UK. Headlines are set in **Jolibri**, Mateo's display typeface in development.
 
 Plain HTML, CSS and JavaScript: no build step, no frameworks. Open `index.html` in a browser and it works.
 
@@ -37,7 +37,7 @@ In this first draft the images load straight from Behance. Before launch, downlo
 
 ## The font
 
-`fonts/SampleSansWeb-Regular.woff2` is a web build of Sample Sans v1.000. Because v1.000 has no accents yet, `tools/build-webfont.py` adds stopgap Spanish characters (á é í ó ú ü ñ, capitals, ¡ ¿) from the font's own shapes. When Sample Sans ships real accents, rebuild from the font repo and delete the patch. The font is under the SIL Open Font License (`fonts/OFL.txt`).
+`fonts/JolibriWeb-Regular.woff2` is a web build of Jolibri v1.000 (built from the font sources, whose files still carry the working name Sample Sans). Because v1.000 has no accents yet, `tools/build-webfont.py` adds stopgap Spanish characters (á é í ó ú ü ñ, capitals, ¡ ¿) from the font's own shapes. When Jolibri ships real accents, rebuild from the font repo and delete the patch. The font is under the SIL Open Font License (`fonts/OFL.txt`).
 
 ## Publishing with GitHub Pages
 
@@ -49,7 +49,7 @@ In this first draft the images load straight from Behance. Before launch, downlo
 
 ## Español
 
-Portafolio bilingüe de Mateo España Portilla. Los titulares usan **Sample Sans**, la tipografía display que Mateo está diseñando.
+Portafolio bilingüe de Mateo España Portilla. Los titulares usan **Jolibri**, la tipografía display que Mateo está diseñando.
 
 ### Cómo editar
 

@@ -1,15 +1,15 @@
 /* VOICE   occasion: a designer's personal portfolio, warm, playful, proud of Pasto
    IDEA    a carnival programme from Pasto: flat lacquer colour fields (barniz de Pasto),
-           taped stickers and polaroids, headlines in the dancing Sample Sans
+           taped stickers and polaroids, headlines in the dancing Jolibri
    PICTURE the hero: "¡Hola! Soy Mateo" letters dancing across a vermilion field,
            a taped polaroid and a blue hummingbird (his handle, colibrí azulado)
    COLOUR  vermilion lead, cobalt support, marigold accent, warm paper and ink
-   TYPE    Sample Sans (display, his own typeface) + Instrument Sans (text)
+   TYPE    Jolibri (display, his own typeface) + Instrument Sans (text)
    LAYOUT  laptop: title left, polaroid + bird right on one field; phone: title, picture, text */
 
 @font-face {
-  font-family: "Sample Sans Web";
-  src: url("../fonts/SampleSansWeb-Regular.woff2") format("woff2");
+  font-family: "Jolibri Web";
+  src: url("../fonts/JolibriWeb-Regular.woff2") format("woff2");
   font-display: swap;
 }
 
@@ -28,7 +28,7 @@
   --wine: #8b1d41;
   --cream: #fff3e2;
   --night: #1d1410;
-  --display: "Sample Sans Web", "Cooper Black", Georgia, serif;
+  --display: "Jolibri Web", "Cooper Black", Georgia, serif;
   --text: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 :root[data-theme=light] { color-scheme: light; }

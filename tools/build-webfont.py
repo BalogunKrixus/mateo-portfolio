@@ -1,7 +1,8 @@
 """
-Build the web font used by the portfolio from the Sample Sans sources.
+Build the web font used by the portfolio from the Jolibri sources
+(the source files still use the working name "Sample Sans").
 
-Sample Sans v1.000 covers basic Latin only, so this script adds the Spanish
+Jolibri v1.000 covers basic Latin only, so this script adds the Spanish
 characters the site needs as composites of existing glyphs, without touching
 the real font sources:
 
@@ -9,7 +10,7 @@ the real font sources:
 
 The acute is the font's own grave accent, mirrored; the tilde is a smaller
 copy of the ~; the dieresis is two small periods; ¡ and ¿ are ! and ? turned
-upside down. Once Sample Sans ships real accents, delete this patch and
+upside down. Once Jolibri ships real accents, delete this patch and
 build straight from the font repo.
 
 Usage (from the portfolio repo root):
@@ -100,13 +101,18 @@ def turn(name, base, unicode, rise=540):
 turn("exclamdown", "exclam", 0xA1)
 turn("questiondown", "question", 0xBF)
 
-# Rename the web family so it never clashes with an installed Sample Sans
-font.info.familyName = "Sample Sans Web"
+# Rename the web family so it never clashes with an installed Jolibri
+font.info.familyName = "Jolibri Web"
+font.info.styleMapFamilyName = "Jolibri Web"
+font.info.openTypeNamePreferredFamilyName = None
+font.info.openTypeNamePreferredSubfamilyName = None
+font.info.openTypeNameCompatibleFullName = None
+font.info.postscriptFullName = "Jolibri Web Regular"
 font.info.styleName = "Regular"
-font.info.postscriptFontName = "SampleSansWeb-Regular"
+font.info.postscriptFontName = "JolibriWeb-Regular"
 
 ttf = compileTTF(font, removeOverlaps=True)
-ttf.save("fonts/SampleSansWeb-Regular.ttf")
+ttf.save("fonts/JolibriWeb-Regular.ttf")
 ttf.flavor = "woff2"
-ttf.save("fonts/SampleSansWeb-Regular.woff2")
-print("built fonts/SampleSansWeb-Regular.woff2 with", len(ttf.getGlyphOrder()), "glyphs")
+ttf.save("fonts/JolibriWeb-Regular.woff2")
+print("built fonts/JolibriWeb-Regular.woff2 with", len(ttf.getGlyphOrder()), "glyphs")
