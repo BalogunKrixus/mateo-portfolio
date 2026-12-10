@@ -1,6 +1,6 @@
 # Mateo España Portilla · Portfolio
 
-Bilingual (Spanish / English) portfolio for Mateo España Portilla, Colombian graphic designer and illustrator based in Leicester, UK. Headlines are set in **Sample Sans**, the display typeface Mateo is designing with Christopher Balogun ([source](https://github.com/BalogunKrixus/samplesans)).
+Bilingual (Spanish / English) portfolio for Mateo España Portilla, Colombian graphic designer and illustrator based in Leicester, UK. Headlines are set in **Sample Sans**, Mateo's display typeface in development.
 
 Plain HTML, CSS and JavaScript: no build step, no frameworks. Open `index.html` in a browser and it works.
 
@@ -49,7 +49,7 @@ In this first draft the images load straight from Behance. Before launch, downlo
 
 ## Español
 
-Portafolio bilingüe de Mateo España Portilla. Los titulares usan **Sample Sans**, la tipografía que Mateo diseña con Christopher Balogun.
+Portafolio bilingüe de Mateo España Portilla. Los titulares usan **Sample Sans**, la tipografía display que Mateo está diseñando.
 
 ### Cómo editar
 
