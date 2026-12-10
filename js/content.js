@@ -29,7 +29,7 @@ window.SITE = {
     links: [
       { label: "Behance", url: "https://www.behance.net/espanaport8acb", handle: "behance.net/espanaport8acb" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/mateo-espa%C3%B1a-portilla-836b1614a", handle: "mateo-españa-portilla" },
-      { label: "Instagram", url: "https://www.instagram.com/colibriasulado", handle: "@colibriasulado" }
+      { label: "Instagram", url: "https://www.instagram.com/mep_299/", handle: "@mep_299" }
     ]
   },
 
