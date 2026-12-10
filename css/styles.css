@@ -235,7 +235,7 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
 
 /* Contact */
 .contact { background: var(--night); color: var(--cream); }
-.contact h2 { font-size: clamp(60px, 14vw, 210px); line-height: .92; color: var(--verm); }
+.contact h2 { font-size: clamp(52px, 6.6vw, 108px); line-height: .92; color: var(--verm); }
 .contact .lede { font-size: 20px; margin-top: 18px; max-width: 36ch; }
 .mail { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 18px; margin-top: 36px; }
 .mail a { font-size: clamp(22px, 3.2vw, 38px); font-weight: 600; text-decoration-thickness: 2px; text-underline-offset: 6px; overflow-wrap: anywhere; }
@@ -276,6 +276,7 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
   .hero .wrap { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .pic, .pic.tall { width: min(86%, 400px); padding: 8px 0 48px; }
   .bird { width: 42%; left: auto; right: -2%; top: auto; bottom: 0; }
+  .contact h2 { font-size: clamp(52px, 12.5vw, 120px); }
   .ccols, .type .top > div, .status, .about .cols { grid-template-columns: minmax(0, 1fr); }
   .glyphs { grid-template-columns: minmax(0, 1fr); }
   .big-g { position: relative; top: 0; max-width: 260px; font-size: 160px; }
