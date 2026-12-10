@@ -53,7 +53,6 @@
     $("#school").innerHTML = t("school").map((sc) => `<li><span class="when">${esc(sc.when)}</span><div><div class="role">${esc(sc.degree)}</div><div class="org">${esc(sc.org)}</div></div></li>`).join("");
     $("#sw").innerHTML = S.software.map((x) => `<span>${esc(x)}</span>`).join("");
     $("#skills").innerHTML = t("skillList").map((s) => `<span class="chip">${esc(s)}</span>`).join("");
-    $("#roadmap").innerHTML = t("roadmap").map((r) => `<li><span class="diamond"></span><span>${esc(r)}</span></li>`).join("");
     $("#presets").innerHTML = t("presets").map((p, i) => `<button type="button" data-p="${i}">${esc(p)}</button>`).join("");
     if (!typed) { $("#t-input").value = t("typeSample"); preview(); }
 

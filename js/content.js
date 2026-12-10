@@ -54,9 +54,7 @@ window.SITE = {
       typeTry: "Escribe algo", typeSize: "Tamaño",
       typeSample: "¡Qué viva el Carnaval de Negros y Blancos!",
       presets: ["¡Qué viva el Carnaval!", "Sabor, color y movimiento", "Pasto 2026", "abcdefghijklmnñopqrstuvwxyz"],
-      glyphs: "Caracteres", status: "Estado", statusText: "Versión 1.000, primer borrador. Licencia SIL Open Font. En camino a Google Fonts.",
-      roadmap: ["Acentos y eñe completos para el español (esta web usa una versión provisional)", "Soporte para más idiomas", "Limpieza de contornos y peso de los símbolos", "Nombre final de la familia"],
-      repo: "Ver el código de la fuente",
+      glyphs: "Caracteres",
       aboutTitle: "Sobre mí",
       bio: [
         "Soy Mateo España Portilla, diseñador gráfico e ilustrador. Me apasiona crear desde una mirada sensible y presente en los detalles, y siempre busco nuevas formas de expresión que respondan con eficiencia a las necesidades de mi entorno.",
@@ -101,9 +99,7 @@ window.SITE = {
       typeTry: "Type something", typeSize: "Size",
       typeSample: "Every word should dance",
       presets: ["Flavour, colour, rhythm", "Every word should dance", "Pasto 2026", "ABCDEFGHIJKLMNOPQRSTUVWXYZ"],
-      glyphs: "Characters", status: "Status", statusText: "Version 1.000, first draft. SIL Open Font License. Headed for Google Fonts.",
-      roadmap: ["Full Spanish accents and ñ (this site uses a stopgap build)", "Support for more languages", "Outline clean-up and symbol weights", "Final family name"],
-      repo: "See the font's source",
+      glyphs: "Characters",
       aboutTitle: "About",
       bio: [
         "I'm Mateo España Portilla, a graphic designer and illustrator. I love making things with a sensitive eye that stays present in the details, and I'm always looking for new ways of expressing ideas that answer the real needs around me.",
