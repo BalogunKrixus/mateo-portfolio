@@ -50,8 +50,7 @@
     $("#bio").innerHTML = t("bio").map((p) => `<p>${esc(p)}</p>`).join("");
     $("#langs").innerHTML = t("langs").map((l) => `<dt>${esc(l.name)}</dt><dd>${esc(l.level)}</dd>`).join("");
     $("#jobs").innerHTML = t("jobs").map((j) => `<li><span class="when">${esc(j.when)}</span><div><div class="role">${esc(j.role)}</div><div class="org">${esc(j.org)}</div><p class="what">${esc(j.what)}</p></div></li>`).join("");
-    const sc = t("school");
-    $("#school").innerHTML = `<li><span class="when">${esc(sc.when)}</span><div><div class="role">${esc(sc.degree)}</div><div class="org">${esc(sc.org)}</div></div></li>`;
+    $("#school").innerHTML = t("school").map((sc) => `<li><span class="when">${esc(sc.when)}</span><div><div class="role">${esc(sc.degree)}</div><div class="org">${esc(sc.org)}</div></div></li>`).join("");
     $("#sw").innerHTML = S.software.map((x) => `<span>${esc(x)}</span>`).join("");
     $("#skills").innerHTML = t("skillList").map((s) => `<span class="chip">${esc(s)}</span>`).join("");
     $("#roadmap").innerHTML = t("roadmap").map((r) => `<li><span class="diamond"></span><span>${esc(r)}</span></li>`).join("");

@@ -63,13 +63,15 @@ window.SITE = {
         { role: "Práctica profesional y diseñador gráfico", org: "Fundación Amparo San José", when: "Feb – Jun 2021", what: "Piezas para redes sociales, rediseño de marca, diseño editorial, fotografía, diseño de información y actualización de la página web." },
         { role: "Monitor de apoyo en diseño gráfico", org: "Oficina de Acreditación y Certificación, Universidad de Nariño", when: "2018 – 2022", what: "Piezas para redes, mailings, presentaciones, marca, editorial, restauración fotográfica, impresos, estrategias creativas, ilustración, invitaciones y edición de video." }
       ],
-      school: { degree: "Diseño Gráfico y Multimedial", org: "Universidad de Nariño, sede Torobajo", when: "2016 – 2023" },
+      school: [
+        { degree: "Maestría en Innovación y Gestión del Diseño", org: "De Montfort University", when: "2024 – 2025" },
+        { degree: "Diseño Gráfico y Multimedial", org: "Universidad de Nariño, sede Torobajo", when: "2016 – 2023" }
+      ],
       langs: [{ name: "Español", level: "Nativo" }, { name: "Inglés", level: "Avanzado (B2), con experiencia laboral presencial en Estados Unidos" }],
       skillList: ["Food design", "Diseño editorial", "Diseño sonoro", "Branding e identidad visual", "Ilustración", "Fotografía", "Social media", "Postproducción audiovisual", "Infografías"],
       contactTitle: "¿Hablamos?",
       contactLede: "Cuéntame tu proyecto. Respondo en español o en inglés.",
-      copy: "Copiar", copied: "Copiado",
-      footer: "Titulares en Sample Sans, de Christopher Balogun y Mateo España Portilla. Texto en Instrument Sans."
+      copy: "Copiar", copied: "Copiado"
     },
     en: {
       draft: "Draft v0.1 for Mateo's review · temporary images from Behance",
@@ -104,13 +106,15 @@ window.SITE = {
         { role: "Design intern and graphic designer", org: "Fundación Amparo San José", when: "Feb – Jun 2021", what: "Social media graphics, brand redesign, editorial design, photography, information design and website updates." },
         { role: "Graphic design assistant", org: "Accreditation and Certification Office, Universidad de Nariño", when: "2018 – 2022", what: "Social graphics, mailings, presentations, branding, editorial, photo restoration, print, creative strategy, illustration, invitations and video editing." }
       ],
-      school: { degree: "Graphic and Multimedia Design", org: "Universidad de Nariño, Torobajo campus", when: "2016 – 2023" },
+      school: [
+        { degree: "Master's in Design Innovation and Management", org: "De Montfort University", when: "2024 – 2025" },
+        { degree: "Graphic and Multimedia Design", org: "Universidad de Nariño, Torobajo campus", when: "2016 – 2023" }
+      ],
       langs: [{ name: "Spanish", level: "Native" }, { name: "English", level: "Advanced (B2), with on-site work experience in the United States" }],
       skillList: ["Food design", "Editorial design", "Sound design", "Branding and visual identity", "Illustration", "Photography", "Social media", "Video post-production", "Infographics"],
       contactTitle: "Let's talk",
       contactLede: "Tell me about your project. I reply in Spanish or English.",
-      copy: "Copy", copied: "Copied",
-      footer: "Headlines set in Sample Sans, by Christopher Balogun and Mateo España Portilla. Text in Instrument Sans."
+      copy: "Copy", copied: "Copied"
     }
   },
 
