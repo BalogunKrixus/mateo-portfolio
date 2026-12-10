@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mateo España Portilla</title>
+<meta name="claude:search" content="A bilingual Spanish and English portfolio website for a Colombian graphic designer and illustrator. Visitors browse a filterable grid of projects that open into galleries, try out a custom display typeface in a live type tester, read a CV and find contact links. It looks like a carnival poster: dancing display letters on vermilion, cobalt and marigold colour fields with taped polaroids and sticker cards.">
+<meta name="description" content="Mateo España Portilla, diseñador gráfico e ilustrador de Pasto, Colombia. Graphic designer and illustrator from Pasto, Colombia.">
+<link rel="preload" href="fonts/SampleSansWeb-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="draft" id="draft" hidden data-t="draft"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="mark" href="#top">Mateo España</a>
+    <nav class="links" aria-label="Main">
+      <a href="#work" data-t="navWork">Proyectos</a>
+      <a href="#type" data-t="navType">Tipografía</a>
+      <a href="#about" data-t="navAbout">Sobre mí</a>
+      <a href="#contact" data-t="navContact">Contacto</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" id="lang-es" data-lang="es" aria-pressed="true">ES</button>
+      <button type="button" id="lang-en" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero band" aria-labelledby="hello">
+    <div class="wrap">
+      <div>
+        <h1 id="hello"><span class="dance" data-dance="heroHello">¡Hola!</span><span class="l2 dance" data-dance="heroName">Soy Mateo</span></h1>
+        <p class="role" data-t="heroRole"></p>
+        <p class="avail"><i aria-hidden="true"></i><span data-t="available"></span></p>
+        <div class="ctas">
+          <a class="btn dark" href="#work" data-t="ctaWork">Ver proyectos</a>
+          <a class="btn" href="#contact" data-t="ctaMail">Escríbeme</a>
+        </div>
+      </div>
+      <div class="pic">
+        <figure class="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="crop" id="photo"><span class="fb" aria-hidden="true">Mateo</span></div>
+          <figcaption>Pasto, Colombia</figcaption>
+        </figure>
+        <svg class="bird" viewBox="0 0 400 300" role="img" aria-label="Colibrí azul / Blue hummingbird">
+          <defs>
+            <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a4be0"/><stop offset="1" stop-color="#11a0b4"/></linearGradient>
+            <linearGradient id="wg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2242d2"/><stop offset="1" stop-color="#8fb4ff"/></linearGradient>
+          </defs>
+          <path d="M215 125 C250 82 300 62 362 62 C322 96 276 126 236 142 Z" fill="url(#wg)" opacity=".55" stroke="#1d1410" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M288 206 L366 236 L332 220 L372 262 L300 230 Z" fill="#14257f" stroke="#1d1410" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M150 125 C150 95 185 85 207 100 C242 126 266 170 302 214 C260 206 214 186 184 166 C164 153 150 142 150 125 Z" fill="url(#bd)" stroke="#1d1410" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M159 132 C166 150 180 160 197 163 C186 151 177 141 171 127 Z" fill="#e6421b" stroke="#1d1410" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M152 117 L38 146 L152 128 Z" fill="#1d1410"/>
+          <circle cx="176" cy="111" r="6.5" fill="#1d1410"/><circle cx="178" cy="109" r="2" fill="#fff3e2"/>
+          <path d="M205 118 C218 62 258 26 322 10 C302 56 272 100 226 136 Z" fill="url(#wg)" stroke="#1d1410" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M220 112 C240 80 268 52 300 32 M228 124 C252 98 278 72 306 52" stroke="#fff3e2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".8"/>
+          <path d="M196 140 C222 160 252 180 280 196" stroke="#fff3e2" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".55"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <section class="band" id="work" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="head">
+        <h2 id="work-h" data-t="workTitle">Proyectos</h2>
+        <p data-t="workLede"></p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filter"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="type band" id="type" aria-labelledby="type-h">
+    <div class="wrap">
+      <div class="top">
+        <h2 id="type-h"><span class="dance" data-dance="typeTitle">Sample Sans</span></h2>
+        <div>
+          <p class="lede" data-t="typeLede"></p>
+          <p class="note" data-t="typeNote"></p>
+        </div>
+      </div>
+
+      <div class="tester">
+        <div class="tbar">
+          <label class="grow"><span class="vh" data-t="typeTry">Escribe algo</span><input type="text" id="t-input" autocomplete="off" spellcheck="false"></label>
+          <label for="t-size"><span data-t="typeSize">Tamaño</span> <input type="range" id="t-size" min="24" max="200" value="88"> <output id="t-out">88px</output></label>
+        </div>
+        <div class="presets" id="presets"></div>
+        <p class="preview" id="t-preview" aria-live="polite"></p>
+      </div>
+
+      <div class="glyphs">
+        <div class="big-wrap"><div class="big-g" id="big-g" aria-live="polite"><span id="big-ch">Ñ</span><small id="big-code">U+00D1</small></div></div>
+        <div class="gl">
+          <h3 data-t="glyphs">Caracteres</h3>
+          <div class="cells" id="cells"></div>
+        </div>
+      </div>
+
+      <div class="status">
+        <div>
+          <h3 data-t="status">Estado</h3>
+          <p data-t="statusText"></p>
+          <a class="btn" href="https://github.com/BalogunKrixus/samplesans" data-t="repo">Ver el código de la fuente</a>
+        </div>
+        <ul id="roadmap"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="about band" id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="head"><h2 id="about-h" data-t="aboutTitle">Sobre mí</h2></div>
+      <div class="cols">
+        <div>
+          <div class="bio" id="bio"></div>
+          <div class="blk"><h3 data-t="software">Software</h3><div class="sw" id="sw"></div></div>
+          <div class="blk langs"><h3 data-t="languages">Idiomas</h3><dl id="langs"></dl></div>
+        </div>
+        <div>
+          <h3 class="vh" data-t="experience">Experiencia</h3>
+          <ul class="jobs" id="jobs"></ul>
+          <div class="blk"><h3 data-t="education">Educación</h3><ul class="jobs" id="school"></ul></div>
+          <div class="blk"><h3 data-t="skills">Habilidades</h3><div class="skills" id="skills"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact band" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <h2 id="contact-h"><span class="dance" data-dance="contactTitle">¿Hablamos?</span></h2>
+      <p class="lede" data-t="contactLede"></p>
+      <div class="mail">
+        <a id="mail" href="#"></a>
+        <button class="btn" type="button" id="copy" data-t="copy">Copiar</button>
+      </div>
+      <div class="social" id="social"></div>
+      <footer class="foot">
+        <p data-t="footer"></p>
+        <p>© <span id="yr">2026</span> Mateo España Portilla</p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <button class="x" type="button" id="d-close" aria-label="Cerrar">×</button>
+  <div class="dlg">
+    <div class="gal" id="d-gal">
+      <div class="slides" id="d-slides" tabindex="0"></div>
+      <span class="count" id="d-count"></span>
+      <div class="arrows">
+        <button type="button" id="d-prev" aria-label="Anterior">←</button>
+        <button type="button" id="d-next" aria-label="Siguiente">→</button>
+      </div>
+    </div>
+    <div class="info">
+      <div class="m" id="d-cats"></div>
+      <h3 id="d-title"></h3>
+      <p class="client" id="d-client"></p>
+      <p class="sum" id="d-sum"></p>
+      <dl class="facts" id="d-facts"></dl>
+      <a class="btn dark" id="d-link" href="#"></a>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
