@@ -59,7 +59,7 @@ window.SITE = {
         "Soy Mateo España Portilla, diseñador gráfico e ilustrador. Me apasiona crear desde una mirada sensible y presente en los detalles, y siempre busco nuevas formas de expresión que respondan con eficiencia a las necesidades de mi entorno.",
         "Mi trabajo reúne proyectos académicos, independientes y personales: comida convertida en letras, revistas, marcas, fotografía y piezas hechas con y para la comunidad de Pasto."
       ],
-      experience: "Experiencia", education: "Educación", languages: "Idiomas", skills: "Habilidades", software: "Software",
+      experience: "Experiencia", education: "Educación",  skills: "Habilidades", software: "Software",
       jobs: [
         { role: "Freelance", org: "Proyectos creativos y culturales", when: "Dic 2023 – hoy", what: "Ilustración, fotografía, diseño editorial, branding e identidad visual, social media, edición sonora y postproducción audiovisual." },
         { role: "Práctica profesional y diseñador gráfico", org: "Fundación Amparo San José", when: "Feb – Jun 2021", what: "Piezas para redes sociales, rediseño de marca, diseño editorial, fotografía, diseño de información y actualización de la página web." },
@@ -69,7 +69,6 @@ window.SITE = {
         { degree: "Maestría en Innovación y Gestión del Diseño", org: "De Montfort University", when: "2024 – 2025" },
         { degree: "Diseño Gráfico y Multimedial", org: "Universidad de Nariño, sede Torobajo", when: "2016 – 2023" }
       ],
-      langs: [{ name: "Español", level: "Nativo" }, { name: "Inglés", level: "Avanzado (B2), con experiencia laboral presencial en Estados Unidos" }],
       skillList: ["Food design", "Diseño editorial", "Diseño sonoro", "Branding e identidad visual", "Ilustración", "Fotografía", "Social media", "Postproducción audiovisual", "Infografías"],
       contactTitle: "¿Hablamos?",
       contactLede: "Cuéntame tu proyecto. Respondo en español o en inglés.",
@@ -103,7 +102,7 @@ window.SITE = {
         "I'm Mateo España Portilla, a graphic designer and illustrator. I love making things with a sensitive eye that stays present in the details, and I'm always looking for new ways of expressing ideas that answer the real needs around me.",
         "My work brings together academic, independent and personal projects: food turned into lettering, magazines, brands, photography, and pieces made with and for the community of Pasto."
       ],
-      experience: "Experience", education: "Education", languages: "Languages", skills: "Skills", software: "Software",
+      experience: "Experience", education: "Education",  skills: "Skills", software: "Software",
       jobs: [
         { role: "Freelance", org: "Creative and cultural projects", when: "Dec 2023 – now", what: "Illustration, photography, editorial design, branding and visual identity, social media, sound editing and video post-production." },
         { role: "Design intern and graphic designer", org: "Fundación Amparo San José", when: "Feb – Jun 2021", what: "Social media graphics, brand redesign, editorial design, photography, information design and website updates." },
@@ -113,7 +112,6 @@ window.SITE = {
         { degree: "Master's in Design Innovation and Management", org: "De Montfort University", when: "2024 – 2025" },
         { degree: "Graphic and Multimedia Design", org: "Universidad de Nariño, Torobajo campus", when: "2016 – 2023" }
       ],
-      langs: [{ name: "Spanish", level: "Native" }, { name: "English", level: "Advanced (B2), with on-site work experience in the United States" }],
       skillList: ["Food design", "Editorial design", "Sound design", "Branding and visual identity", "Illustration", "Photography", "Social media", "Video post-production", "Infographics"],
       contactTitle: "Let's talk",
       contactLede: "Tell me about your project. I reply in Spanish or English.",

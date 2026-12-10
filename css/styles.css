@@ -223,8 +223,6 @@ input[type=range] { accent-color: var(--verm); width: 150px; height: 44px; }
 .blk h3 { font-family: var(--display); font-size: 30px; margin-bottom: 14px; }
 .sw { display: flex; flex-wrap: wrap; gap: 10px; }
 .sw span { display: grid; place-items: center; width: 50px; height: 50px; border: 2px solid var(--line); border-radius: 12px; font-weight: 700; font-size: 17px; }
-.langs dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 18px; margin: 0; }
-.langs dt { font-weight: 700; }
 .langs dd { margin: 0; color: var(--muted); }
 .jobs { list-style: none; margin: 0; padding: 0; }
 .jobs li { display: grid; grid-template-columns: 9.5em minmax(0, 1fr); gap: 4px 20px; padding: 18px 0; border-top: 2px solid var(--line); }

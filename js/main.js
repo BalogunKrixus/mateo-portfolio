@@ -48,7 +48,6 @@
     $("#track").innerHTML = `<ul>${items}</ul><ul>${items}</ul>`;
 
     $("#bio").innerHTML = t("bio").map((p) => `<p>${esc(p)}</p>`).join("");
-    $("#langs").innerHTML = t("langs").map((l) => `<dt>${esc(l.name)}</dt><dd>${esc(l.level)}</dd>`).join("");
     $("#jobs").innerHTML = t("jobs").map((j) => `<li><span class="when">${esc(j.when)}</span><div><div class="role">${esc(j.role)}</div><div class="org">${esc(j.org)}</div><p class="what">${esc(j.what)}</p></div></li>`).join("");
     $("#school").innerHTML = t("school").map((sc) => `<li><span class="when">${esc(sc.when)}</span><div><div class="role">${esc(sc.degree)}</div><div class="org">${esc(sc.org)}</div></div></li>`).join("");
     $("#sw").innerHTML = S.software.map((x) => `<span>${esc(x)}</span>`).join("");
